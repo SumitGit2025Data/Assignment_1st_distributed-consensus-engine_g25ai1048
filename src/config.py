@@ -1,0 +1,13 @@
+HOST="127.0.0.1"
+
+NODES={
+    1:5001,
+    2:5002,
+    3:5003,
+    4:5004,
+    5:5005
+}
+
+HEARTBEAT_INTERVAL=2
+
+HEARTBEAT_TIMEOUT=6
